@@ -66,7 +66,7 @@ CREATE TABLE VisionGuard.Detection_rule (
     critically VARCHAR(16) NOT NULL,
     CONSTRAINT detection_rule_critically_check CHECK (critically IN ('low', 'medium', 'high', 'critical')),
     priority SMALLINT NOT NULL DEFAULT 100,
-    CONSTRAINT detection_rule_priority_check CHECK (priority >= 0),
+    CONSTRAINT detection_rule_priority_check CHECK (priority BETWEEN 0 AND 1000),
     valid_from TIMESTAMPTZ NOT NULL,
     valid_to TIMESTAMPTZ,
     CONSTRAINT detection_rule_dates_check CHECK (valid_to IS NULL OR valid_to > valid_from),
@@ -115,7 +115,8 @@ CREATE TABLE VisionGuard.Camera_zone(
     polygon_json JSONB NOT NULL,
     CONSTRAINT polygon_json_check CHECK(jsonb_typeof(polygon_json) = 'array'),
     is_active BOOLEAN NOT NULL DEFAULT TRUE,
-    created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP
+    created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT unique_cam_zone_cam_id_zone_id UNIQUE (camera_id, zone_id)
 );
 
 CREATE TABLE VisionGuard.Shift (
