@@ -1,0 +1,51 @@
+rule_id,rule_key,version,object_class,zone_type,min_confidence,critically,priority,valid_from,valid_to
+1,entry-person,1,person,entrance,0.799,low,200,2026-08-29 12:00:00.000+05:00,2026-09-18 12:00:00.000+05:00
+2,entry-person,2,person,entrance,0.798,low,200,2026-09-18 12:00:00.000+05:00,2026-10-08 12:00:00.000+05:00
+3,entry-person,3,person,entrance,0.797,low,200,2026-10-08 12:00:00.000+05:00,2026-10-28 12:00:00.000+05:00
+4,entry-person,4,person,entrance,0.796,low,200,2026-10-28 12:00:00.000+05:00,2026-11-17 12:00:00.000+05:00
+5,entry-person,5,person,entrance,0.795,low,200,2026-11-17 12:00:00.000+05:00,
+6,entry-car,1,car,entrance,0.844,high,700,2026-08-29 12:00:00.000+05:00,2026-09-18 12:00:00.000+05:00
+7,entry-car,2,car,entrance,0.843,high,700,2026-09-18 12:00:00.000+05:00,2026-10-08 12:00:00.000+05:00
+8,entry-car,3,car,entrance,0.842,high,700,2026-10-08 12:00:00.000+05:00,2026-10-28 12:00:00.000+05:00
+9,entry-car,4,car,entrance,0.841,high,700,2026-10-28 12:00:00.000+05:00,2026-11-17 12:00:00.000+05:00
+10,entry-car,5,car,entrance,0.840,high,700,2026-11-17 12:00:00.000+05:00,
+11,parking-person,1,person,parking,0.814,medium,400,2026-08-29 12:00:00.000+05:00,2026-09-18 12:00:00.000+05:00
+12,parking-person,2,person,parking,0.813,medium,400,2026-09-18 12:00:00.000+05:00,2026-10-08 12:00:00.000+05:00
+13,parking-person,3,person,parking,0.812,medium,400,2026-10-08 12:00:00.000+05:00,2026-10-28 12:00:00.000+05:00
+14,parking-person,4,person,parking,0.811,medium,400,2026-10-28 12:00:00.000+05:00,2026-11-17 12:00:00.000+05:00
+15,parking-person,5,person,parking,0.810,medium,400,2026-11-17 12:00:00.000+05:00,
+16,parking-car-confirmed,1,car,parking,0.939,medium,350,2026-08-29 12:00:00.000+05:00,2026-09-18 12:00:00.000+05:00
+17,parking-car-confirmed,2,car,parking,0.938,medium,350,2026-09-18 12:00:00.000+05:00,2026-10-08 12:00:00.000+05:00
+18,parking-car-confirmed,3,car,parking,0.937,medium,350,2026-10-08 12:00:00.000+05:00,2026-10-28 12:00:00.000+05:00
+19,parking-car-confirmed,4,car,parking,0.936,medium,350,2026-10-28 12:00:00.000+05:00,2026-11-17 12:00:00.000+05:00
+20,parking-car-confirmed,5,car,parking,0.935,medium,350,2026-11-17 12:00:00.000+05:00,
+21,boundary-person,1,person,perimeter,0.814,high,600,2026-08-29 12:00:00.000+05:00,2026-09-18 12:00:00.000+05:00
+22,boundary-person,2,person,perimeter,0.813,high,600,2026-09-18 12:00:00.000+05:00,2026-10-08 12:00:00.000+05:00
+23,boundary-person,3,person,perimeter,0.812,high,600,2026-10-08 12:00:00.000+05:00,2026-10-28 12:00:00.000+05:00
+24,boundary-person,4,person,perimeter,0.811,high,600,2026-10-28 12:00:00.000+05:00,2026-11-17 12:00:00.000+05:00
+25,boundary-person,5,person,perimeter,0.810,high,600,2026-11-17 12:00:00.000+05:00,
+26,boundary-car,1,car,perimeter,0.834,high,620,2026-08-29 12:00:00.000+05:00,2026-09-18 12:00:00.000+05:00
+27,boundary-car,2,car,perimeter,0.833,high,620,2026-09-18 12:00:00.000+05:00,2026-10-08 12:00:00.000+05:00
+28,boundary-car,3,car,perimeter,0.832,high,620,2026-10-08 12:00:00.000+05:00,2026-10-28 12:00:00.000+05:00
+29,boundary-car,4,car,perimeter,0.831,high,620,2026-10-28 12:00:00.000+05:00,2026-11-17 12:00:00.000+05:00
+30,boundary-car,5,car,perimeter,0.830,high,620,2026-11-17 12:00:00.000+05:00,
+31,loading-person,1,person,danger,0.809,critical,900,2026-08-29 12:00:00.000+05:00,2026-09-18 12:00:00.000+05:00
+32,loading-person,2,person,danger,0.808,critical,900,2026-09-18 12:00:00.000+05:00,2026-10-08 12:00:00.000+05:00
+33,loading-person,3,person,danger,0.807,critical,900,2026-10-08 12:00:00.000+05:00,2026-10-28 12:00:00.000+05:00
+34,loading-person,4,person,danger,0.806,critical,900,2026-10-28 12:00:00.000+05:00,2026-11-17 12:00:00.000+05:00
+35,loading-person,5,person,danger,0.805,critical,900,2026-11-17 12:00:00.000+05:00,
+36,loading-car,1,car,danger,0.839,high,800,2026-08-29 12:00:00.000+05:00,2026-09-18 12:00:00.000+05:00
+37,loading-car,2,car,danger,0.838,high,800,2026-09-18 12:00:00.000+05:00,2026-10-08 12:00:00.000+05:00
+38,loading-car,3,car,danger,0.837,high,800,2026-10-08 12:00:00.000+05:00,2026-10-28 12:00:00.000+05:00
+39,loading-car,4,car,danger,0.836,high,800,2026-10-28 12:00:00.000+05:00,2026-11-17 12:00:00.000+05:00
+40,loading-car,5,car,danger,0.835,high,800,2026-11-17 12:00:00.000+05:00,
+41,parking-car,1,car,parking,0.819,low,350,2026-08-29 12:00:00.000+05:00,2026-09-18 12:00:00.000+05:00
+42,parking-car,2,car,parking,0.818,low,350,2026-09-18 12:00:00.000+05:00,2026-10-08 12:00:00.000+05:00
+43,parking-car,3,car,parking,0.817,low,350,2026-10-08 12:00:00.000+05:00,2026-10-28 12:00:00.000+05:00
+44,parking-car,4,car,parking,0.816,low,350,2026-10-28 12:00:00.000+05:00,2026-11-17 12:00:00.000+05:00
+45,parking-car,5,car,parking,0.815,low,350,2026-11-17 12:00:00.000+05:00,
+46,boundary-person-confirmed,1,person,perimeter,0.919,critical,920,2026-08-29 12:00:00.000+05:00,2026-09-18 12:00:00.000+05:00
+47,boundary-person-confirmed,2,person,perimeter,0.918,critical,920,2026-09-18 12:00:00.000+05:00,2026-10-08 12:00:00.000+05:00
+48,boundary-person-confirmed,3,person,perimeter,0.917,critical,920,2026-10-08 12:00:00.000+05:00,2026-10-28 12:00:00.000+05:00
+49,boundary-person-confirmed,4,person,perimeter,0.916,critical,920,2026-10-28 12:00:00.000+05:00,2026-11-17 12:00:00.000+05:00
+50,boundary-person-confirmed,5,person,perimeter,0.915,critical,920,2026-11-17 12:00:00.000+05:00,
